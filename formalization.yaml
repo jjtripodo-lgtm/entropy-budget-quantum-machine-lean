@@ -1,0 +1,218 @@
+# Formalization metadata v0.4
+version: v0.4
+project:
+  name: "The entropy budget of a quantum machine: a sharp heat and purification frontier"
+  description: >-
+    A finite-dimensional thermal Lindblad heat and entropy frontier at specified
+    operator-norm bath budget and heterogeneous jump affinities bounded by a common cap.
+    Actual finite-time paths, repeated one-qubit feedback and purification,
+    efficient Kraus measurement and pure subsystem reset entropy charges, and
+    synchronized finite-record weighted boundary accounting are formalized under
+    the stated hypotheses.
+  authors:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  responsible_maintainers:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  license: Apache-2.0
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - quant-ph
+  - math-ph
+  msc2020:
+  - "81P45"
+  - "82C10"
+sources:
+- title: The entropy budget of a quantum machine - a sharp heat and purification frontier
+  authors:
+  - John Tripodo
+  type: paper
+  relationship: formalizes
+  note: Companion manuscript, December 2026; formalization and manuscript developed together.
+- title: Quantum jump approach to microscopic heat engines
+  authors:
+  - P. Menczel
+  - C. Flindt
+  - K. Brandner
+  id: arXiv:2005.12231
+  type: paper
+  relationship: background
+  note: Spectral pair aggregation, common-affinity antecedent.
+- title: Universal trade-off relation between power and efficiency for heat engines
+  authors:
+  - N. Shiraishi
+  - K. Saito
+  - H. Tasaki
+  id: arXiv:1605.00356
+  type: paper
+  relationship: background
+- title: Superconducting-like heat current - effective cancellation of current-dissipation trade-off by quantum coherence
+  authors:
+  - H. Tajima
+  - K. Funo
+  id: arXiv:2004.13412
+  type: paper
+  relationship: background
+- title: Second law of thermodynamics with discrete quantum feedback control
+  authors:
+  - T. Sagawa
+  - M. Ueda
+  id: "10.1103/PhysRevLett.100.080403"
+  type: paper
+  relationship: background
+formalization:
+  language: Lean 4
+  toolchain: leanprover/lean4:v4.36.0
+  mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: ["OpenAI ChatGPT/Codex (exact underlying model versions unavailable)"]
+    framework: OpenAI AI-assisted multi-agent workflow
+    tool_setup: Mathematical exploration and proof drafting, Lean formalization, independent proof criticism, source replay and packaging.
+  - method: agent
+    models: ["Anthropic Claude (reported by contributor; exact model variant unavailable)"]
+    framework: Claude-assisted workflow
+    tool_setup: Independently reconstructed and ran the local protected default and paranoid Comparator preflight on the frozen proof artifact.
+  notes: >-
+    The work is primarily AI-generated. John Tripodo is the sole human contributor
+    and states that none was personally checked and understood. Exact underlying
+    model identifiers and versions are not available for all stages.
+fidelity:
+  divergences: >-
+    Full-rank differentiable thermal path regularity, supplied record probability flow
+    and boundary-operation entropy binding, explicit integrability. Arbitrary general
+    instrument-tree realization and asynchronous control, singular continuous-time
+    trajectories, strong-drive steady attainment, arbitrary-scale and multiple-bath
+    sharpness beyond the literal single-qubit witness, and sealed storage/coherent
+    information results are outside the formal targets. The supporting information
+    charge lemmas are not claimed novel; common-affinity aggregation is credited.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: >-
+    Independent exact-source replays and local protected default and paranoid
+    Comparator passed all 27 selected statements on 23 December 2026. The six
+    bundled checkers accepted; 139 named axiom rows were standard-only. Local
+    preflight is not Palomar mechanical verification, editorial acceptance, novelty
+    review or human review.
+alignment:
+  namespace: HeatCeiling
+  statements:
+  - source: Literal finite-affinity instantaneous thermal chain
+    lean: HeatCeiling.physical_thermal_chain
+    module: Solution
+    status: proved
+  - source: Literal finite-time frontier with time-dependent unital family
+    lean: HeatCeiling.physical_integrated_frontier_time_neutral
+    module: Solution
+    status: proved
+  - source: Finite-time physical mean heat ceiling with dimension/time correction
+    lean: HeatCeiling.physical_mean_heat_bound
+    module: Solution
+    status: proved
+  - source: Literal one-qubit instantaneous frontier at fixed jump scale
+    lean: HeatCeiling.qubit_actual_frontier
+    module: Solution
+    status: proved
+  - source: Exact two-outcome feedback reset
+    lean: HeatCeiling.actual_feedback_cycle
+    module: Solution
+    status: proved
+  - source: Right-limit physical one-cycle heat and entropy-removal rates
+    lean: HeatCeiling.actual_feedback_heat_entropy_rates
+    module: Solution
+    status: proved
+  - source: Conditional finite scalar weighted frontier assembly
+    lean: HeatCeiling.finite_feedback_frontier
+    module: Solution
+    status: proved
+  - source: Actual repeated binary-record cycle right-limit rates, arbitrary positive integer n(t)
+    lean: HeatCeiling.repeated_cycle_limit
+    module: Solution
+    status: proved
+  - source: Physical instantaneous second law
+    lean: HeatCeiling.physical_second_law
+    module: Solution
+    status: proved
+  - source: Physical integrated second law
+    lean: HeatCeiling.physical_integrated_second_law
+    module: Solution
+    status: proved
+  - source: Unique scalar Lambert root
+    lean: HeatCeiling.lambert_root_exists
+    module: Solution
+    status: proved
+  - source: Purification coefficient limiting value
+    lean: HeatCeiling.kappa_limit
+    module: Solution
+    status: proved
+  - source: Physical finite-affinity purification ceiling
+    lean: HeatCeiling.physical_purification_ceiling
+    module: Solution
+    status: proved
+  - source: Literal physical qubit finite-affinity purification attainment
+    lean: HeatCeiling.physical_purification_attained
+    module: Solution
+    status: proved
+  - source: Finite synchronized conditioned physical-path frontier and derived entropy ledger
+    lean: HeatCeiling.adaptive_physical_heat_frontier
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint entropy_le_diagonal
+    lean: HeatCeiling.entropy_le_diagonal
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint density_entropy_nonnegative
+    lean: HeatCeiling.density_entropy_nonnegative
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint shannon_le_log_card
+    lean: HeatCeiling.shannon_le_log_card
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint density_entropy_le_log_card
+    lean: HeatCeiling.density_entropy_le_log_card
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint entropy_isometry
+    lean: HeatCeiling.entropy_isometry
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint efficient_measurement_entropy_charge
+    lean: HeatCeiling.efficient_measurement_entropy_charge
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint outcome_probabilities_sum
+    lean: HeatCeiling.outcome_probabilities_sum
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint normalized_positive_outcome
+    lean: HeatCeiling.normalized_positive_outcome
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint quantum_entropy_subadditive
+    lean: HeatCeiling.quantum_entropy_subadditive
+    module: Solution
+    status: proved
+  - source: Literal finite quantum entropy endpoint quantum_reset_entropy_charge
+    lean: HeatCeiling.quantum_reset_entropy_charge
+    module: Solution
+    status: proved
+  - source: Literal weighted adaptive quantum charge endpoint physical_operation_charge
+    lean: HeatCeiling.physical_operation_charge
+    module: Solution
+    status: proved
+  - source: Literal weighted adaptive quantum charge endpoint adaptive_physical_operation_charges
+    lean: HeatCeiling.adaptive_physical_operation_charges
+    module: Solution
+    status: proved

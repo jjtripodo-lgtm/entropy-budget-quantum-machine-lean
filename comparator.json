@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HeatCeiling.physical_thermal_chain",
+    "HeatCeiling.physical_integrated_frontier_time_neutral",
+    "HeatCeiling.physical_mean_heat_bound",
+    "HeatCeiling.qubit_actual_frontier",
+    "HeatCeiling.actual_feedback_cycle",
+    "HeatCeiling.actual_feedback_heat_entropy_rates",
+    "HeatCeiling.finite_feedback_frontier",
+    "HeatCeiling.repeated_cycle_limit",
+    "HeatCeiling.physical_second_law",
+    "HeatCeiling.physical_integrated_second_law",
+    "HeatCeiling.lambert_root_exists",
+    "HeatCeiling.kappa_limit",
+    "HeatCeiling.physical_purification_ceiling",
+    "HeatCeiling.physical_purification_attained",
+    "HeatCeiling.adaptive_physical_heat_frontier",
+    "HeatCeiling.entropy_le_diagonal",
+    "HeatCeiling.density_entropy_nonnegative",
+    "HeatCeiling.shannon_le_log_card",
+    "HeatCeiling.density_entropy_le_log_card",
+    "HeatCeiling.entropy_isometry",
+    "HeatCeiling.efficient_measurement_entropy_charge",
+    "HeatCeiling.outcome_probabilities_sum",
+    "HeatCeiling.normalized_positive_outcome",
+    "HeatCeiling.quantum_entropy_subadditive",
+    "HeatCeiling.quantum_reset_entropy_charge",
+    "HeatCeiling.physical_operation_charge",
+    "HeatCeiling.adaptive_physical_operation_charges"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
